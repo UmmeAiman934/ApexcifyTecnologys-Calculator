@@ -1,0 +1,104 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:#1e293b;
+position:fixed;
+width:100%;
+top:0;
+}
+
+nav ul{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero button{
+padding:12px 25px;
+margin-top:20px;
+border:none;
+background:#38bdf8;
+color:white;
+border-radius:8px;
+cursor:pointer;
+}
+
+section{
+padding:100px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.skill-box{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.skill-box span{
+background:#38bdf8;
+padding:10px 20px;
+border-radius:30px;
+}
+
+.project-card{
+background:#1e293b;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+transition:.3s;
+}
+
+.project-card:hover{
+transform:translateY(-8px);
+}
+
+.socials{
+display:flex;
+justify-content:center;
+gap:20px;
+font-size:30px;
+margin-top:20px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#1e293b;
+}
